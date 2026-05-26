@@ -1,0 +1,32 @@
+[
+    {
+        "workflow_id": "69ae27073cc8c48198231a11",
+        "description": "PyEZ - get alarm on device",
+        "input": "trigger alarm on device, PyEZ action",
+        "expected": "Workflow SUCCESS or FAIL with logs"
+    },
+    {
+        "workflow_id": "69f087e53a5803423c12d132",
+        "description": "PyEZ - another instance",
+        "input": "trigger alarm, PyEZ action executes",
+        "expected": "Workflow SUCCESS or FAIL with logs"
+    },
+    {
+        "workflow_id": "69aaaae3c8a8225aab396bea",
+        "description": "SendMail - send notification email",
+        "input": "send mail action triggered",
+        "expected": "Workflow SUCCESS or FAIL with logs"
+    },
+    {
+        "workflow_id": "69aaab1f102c503f665c7e60",
+        "description": "RestCall - make REST API call",
+        "input": "trigger REST call action",
+        "expected": "Workflow SUCCESS or FAIL with logs"
+    },
+    {
+        "workflow_id": "69f1bfec668e86eef3880d8a",
+        "description": "RestCall - second instance",
+        "input": "trigger REST call action",
+        "expected": "Workflow SUCCESS or FAIL with logs"
+    }
+]
